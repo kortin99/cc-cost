@@ -37,7 +37,7 @@ export function printSummary({ total, byDate, byProject }, prices, opts = {}) {
 
   console.log();
   console.log(`${COL.bold}${COL.cyan}${'═'.repeat(60)}${COL.reset}`);
-  console.log(`${COL.bold}  cc-cost — Claude Code Usage Report${COL.reset}`);
+  console.log(`${COL.bold}  claude-cost-lite — Claude Code Usage Report${COL.reset}`);
   console.log(`  Period: ${COL.dim}${periodStr}${COL.reset}`);
   console.log(`${COL.cyan}${LINE}${COL.reset}`);
   console.log(`  input tokens:       ${COL.yellow}${fmt(total.input)}${COL.reset}`);

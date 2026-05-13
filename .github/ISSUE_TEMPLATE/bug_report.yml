@@ -10,8 +10,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: cc-cost version
-      placeholder: "e.g. 0.1.0  (run: cc-cost --version)"
+      label: claude-cost-lite version
+      placeholder: "e.g. 0.1.0  (run: claude-cost-lite --version)"
     validations:
       required: true
 

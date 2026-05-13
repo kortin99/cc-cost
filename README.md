@@ -1,10 +1,10 @@
-# cc-cost
+# claude-cost-lite
 
-[![npm version](https://img.shields.io/npm/v/cc-cost)](https://npmjs.com/package/cc-cost)
-[![npm downloads](https://img.shields.io/npm/dm/cc-cost)](https://npmjs.com/package/cc-cost)
-[![CI](https://github.com/kortin99/cc-cost/actions/workflows/ci.yml/badge.svg)](https://github.com/kortin99/cc-cost/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/claude-cost-lite)](https://npmjs.com/package/claude-cost-lite)
+[![npm downloads](https://img.shields.io/npm/dm/claude-cost-lite)](https://npmjs.com/package/claude-cost-lite)
+[![CI](https://github.com/kortin99/claude-cost-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/kortin99/claude-cost-lite/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js](https://img.shields.io/node/v/cc-cost)](package.json)
+[![Node.js](https://img.shields.io/node/v/claude-cost-lite)](package.json)
 
 > Analyze your [Claude Code](https://claude.ai/code) token usage and estimated cost — straight from local `~/.claude/` data, no API key needed.
 
@@ -46,7 +46,7 @@
 No installation needed. Just run:
 
 ```bash
-npx cc-cost [options]
+npx claude-cost-lite [options]
 
 Options:
   -V, --version              Output the version number
@@ -63,16 +63,16 @@ Options:
 
 ```bash
 # Full report (all history)
-npx cc-cost
+npx claude-cost-lite
 
 # Last 7 days only
-npx cc-cost --days 7
+npx claude-cost-lite --days 7
 
 # Show total cost only
-npx cc-cost --simple
+npx claude-cost-lite --simple
 
 # Use custom pricing (e.g. AWS Bedrock)
-npx cc-cost --price-input 3.00 --price-output 15.00 --price-cache-write 3.75 --price-cache-read 0.30
+npx claude-cost-lite --price-input 3.00 --price-output 15.00 --price-cache-write 3.75 --price-cache-read 0.30
 ```
 
 ## Default Pricing
@@ -90,7 +90,7 @@ Prices follow [Anthropic's official Claude Sonnet 4 pricing](https://www.anthrop
 
 ## How It Works
 
-Claude Code stores conversation history as `.jsonl` files under `~/.claude/projects/`. Each line is a JSON record that may contain a `usage` field with token counts. `cc-cost` reads these files, aggregates the counts, and multiplies by the configured prices.
+Claude Code stores conversation history as `.jsonl` files under `~/.claude/projects/`. Each line is a JSON record that may contain a `usage` field with token counts. `claude-cost-lite` reads these files, aggregates the counts, and multiplies by the configured prices.
 
 No data is sent anywhere — everything runs locally.
 

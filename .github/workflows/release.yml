@@ -19,8 +19,8 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: npm
       - run: npm ci
-      - run: node --check bin/cc-cost.js src/collect.js src/cost.js src/display.js
-      - run: node bin/cc-cost.js --help
+      - run: node --check bin/claude-cost-lite.js src/collect.js src/cost.js src/display.js
+      - run: node bin/claude-cost-lite.js --help
 
   publish:
     needs: check

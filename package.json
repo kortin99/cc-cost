@@ -1,10 +1,10 @@
 {
-  "name": "cc-cost",
+  "name": "claude-cost-lite",
   "version": "0.1.0",
   "description": "Analyze Claude Code token usage and cost from local ~/.claude/ data",
   "type": "module",
   "bin": {
-    "cc-cost": "./bin/cc-cost.js"
+    "claude-cost-lite": "./bin/claude-cost-lite.js"
   },
   "files": [
     "bin",
@@ -16,8 +16,8 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node bin/cc-cost.js",
-    "lint": "node --check bin/cc-cost.js src/*.js"
+    "start": "node bin/claude-cost-lite.js",
+    "lint": "node --check bin/claude-cost-lite.js src/*.js"
   },
   "keywords": [
     "claude",
@@ -30,13 +30,13 @@
   ],
   "author": "kortin99",
   "license": "MIT",
-  "homepage": "https://github.com/kortin99/cc-cost#readme",
+  "homepage": "https://github.com/kortin99/claude-cost-lite#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kortin99/cc-cost.git"
+    "url": "git+https://github.com/kortin99/claude-cost-lite.git"
   },
   "bugs": {
-    "url": "https://github.com/kortin99/cc-cost/issues"
+    "url": "https://github.com/kortin99/claude-cost-lite/issues"
   },
   "publishConfig": {
     "access": "public",

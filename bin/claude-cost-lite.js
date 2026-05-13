@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const pkg = JSON.parse(readFileSync(join(__dirname, '..', 'package.json'), 'utf8'));
 
 program
-  .name('cc-cost')
+  .name('claude-cost-lite')
   .description('Analyze Claude Code token usage and cost from local ~/.claude/ data')
   .version(pkg.version)
   .option('-d, --days <n>', 'Only include the last N days (0 = all history)', '0')
@@ -32,7 +32,7 @@ const prices = { ...DEFAULT_PRICES };
 function parsePrice(raw, name) {
   const n = parseFloat(raw);
   if (isNaN(n) || n < 0) {
-    console.error(`cc-cost: invalid price for ${name}: ${JSON.stringify(raw)}`);
+    console.error(`claude-cost-lite: invalid price for ${name}: ${JSON.stringify(raw)}`);
     process.exit(1);
   }
   return n;

@@ -1,4 +1,4 @@
-# Contributing to cc-cost
+# Contributing to claude-cost-lite
 
 Thank you for your interest in contributing!
 
@@ -7,14 +7,14 @@ Thank you for your interest in contributing!
 1. Fork the repository and clone it locally
 2. Install dependencies: `npm install`
 3. Make your changes in a new branch: `git checkout -b feat/your-feature`
-4. Test your changes: `node bin/cc-cost.js`
+4. Test your changes: `node bin/claude-cost-lite.js`
 5. Commit using [Conventional Commits](https://www.conventionalcommits.org/): `feat: add X` / `fix: correct Y`
 6. Open a pull request against `main`
 
 ## Project Structure
 
 ```
-bin/cc-cost.js      CLI entry point (commander config, option parsing)
+bin/claude-cost-lite.js      CLI entry point (commander config, option parsing)
 src/collect.js      Reads ~/.claude/ jsonl files and aggregates token counts
 src/cost.js         Price config and cost calculation helpers
 src/display.js      Terminal output formatting
